@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loops in JS</title>
+</head>
+<body>
+    <h2>JavaScript for Loops</h2>
+    <p id="demo"></p>
+    <script>
+        var astranaut = ["Neil Armstrong", "Buzz Aldrin", "Michael Collins", "Christina Koch", "Jeremy Hansen", "Victor Glover", "Reid Wiseman", "Kayla Barron", "Zena Cardman"];
+        var text = "";
+         var i; 
+         for (i = 0; i < astranaut.length; i++) {
+            text += astranaut[i] + "<br>";
+         }
+         document.getElementById("demo").innerHTML = text; 
+    </script>
+</body>
+</html>
